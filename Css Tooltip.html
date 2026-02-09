@@ -1,0 +1,29 @@
+<html>
+  <head>
+  <title>Tootltip</title>
+    <style>
+      .tooltip {
+            position: relative;  /* This is the anchor point */
+      }
+      .tooltip::before {
+            /* Get the text from data-text attribute */
+            content: attr(data-text);
+            /* POSITION: ABSOLUTE - This makes it float! */
+            position: absolute;
+            bottom: 100%;  /* Place it ABOVE the button */
+            color:white;
+            background-color:black;
+            opacity: 0;  /* Start invisible */
+        .tooltip:hover::before {          
+       opacity: 1;  /* Make it visible on hover */
+        }
+     
+      
+      
+    </style>
+  </head>
+  <body>
+    <h3>CSS Tooltip</h3>
+    <button class="tooltip" data-text="I am the secret message!"> Hover Me </button>
+  </body>
+</html>

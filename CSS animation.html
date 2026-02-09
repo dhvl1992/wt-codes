@@ -1,0 +1,81 @@
+<html>
+<head>
+<title>Animation</title>
+  <style>
+    .color-change-box{
+      height:200px;
+      width:200px;
+      background-color:black;
+      animation: colorChange 5s infinite;
+    }
+    @keyframes colorChange{
+      
+      0% { background-color: black;}
+      50% { background-color: blue;}
+      100% { background-color: orange;}
+    }
+    
+    .ent-box{
+      height:200px;
+      width:200px;
+      background-color:black;
+      /**/
+      animation: entr 2s infinite; 
+      /*animation-name: entr;
+      animation-duration: 2s;
+      animation-iteration-count: infinite;
+       */
+      
+      
+      /* animation: entr 2s infinite alternate; */
+      
+    }
+    @keyframes entr{
+      
+      0% {transform: translateX(0); }
+      100% {transform: translateX(100px);}
+    }
+    .direction-normal{
+      height:200px;
+      width:200px;
+      background-color:black;
+      animation: slideRight 2s infinite normal;
+    }
+    @keyframes slideRight{
+      from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(200px);
+            }
+    }
+    .direction-reverse{
+      height:200px;
+      width:200px;
+      background-color:black;
+      animation: slideRight 2s infinite reverse;
+    }
+    .direction-reverse-ease-in{
+      height:200px;
+      width:200px;
+      background-color:black;
+      animation: slideRight 2s infinite reverse ease-in;
+    }
+
+    </style>
+</head>
+<body>
+<div class="color-change-box"></div>
+  <br><br>
+<div class="ent-box"></div>
+  <br><br>
+
+<div class="direction-normal"></div>
+  <br><br>
+<div class="direction-reverse"></div>
+  <br><br>
+<div class="direction-reverse-ease-in"></div>
+  <br><br>
+  
+</body>
+</html>

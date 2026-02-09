@@ -1,0 +1,48 @@
+<html>
+  <head>
+    <title>Hello</title>
+    <style>
+      .sim_tra{
+        background-color: lightblue;        
+        transition: background-color 2s;
+      }
+      .sim_tra:hover{
+        background-color: coral;        
+      }
+      .mul_tra{
+        background-color: lightblue;
+        transform: scale(1);
+
+        transition: background-color 2s, transform 2s;;
+      }
+      .mul_tra:hover{
+        background-color: coral;
+        transform: scale(1.1);
+      }
+
+       .tim_tra{
+        background-color: lightblue;
+        transition: background-color 2s;
+        width:200px;
+      }
+      .tim_tra:hover{
+        transform: translateX(500px);   
+      }
+      .tim-lin{ transition: transform 3s linear; }
+      .tim-ease{ transition: transform 3s ease; }
+      .tim-ease-in{ transition: transform 3s ease-in; }
+      .tim-ease-out{ transition: transform 3s ease-out; }
+      .tim-ease-in-out{ transition: transform 3s ease-in-out; }
+    </style>
+  </head>
+  <body>
+    <div class="sim_tra" >Simple Transition</div><br>
+    <div class="mul_tra" >Multiple Transition</div><br>
+    <div class="tim_tra tim-lin" >Timing Transition - Linear</div> <br>
+    <div class="tim_tra tim-ease" >Timing Transition - ease</div> <br>
+    <div class="tim_tra tim-ease-in" >Timing Transition - ease-in</div> <br>
+    <div class="tim_tra tim-ease-out" >Timing Transition - ease-out</div> <br>
+    <div class="tim_tra tim-ease-in-out" >Timing Transition - ease-in-out</div> <br>
+    
+  </body>
+</html>
